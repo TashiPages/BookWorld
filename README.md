@@ -198,4 +198,4 @@ Les noms et prénoms des clients sont supprimés avant l'enregistrement des donn
 
 ## 10. Auteur
 
-Projet réalisé dans le cadre d'un travail pédagogique sur les pipelines de données et les API REST.
+Tania Lucas - Projet réalisé dans le cadre du projet final de la formation Data Analyste de DataBird
